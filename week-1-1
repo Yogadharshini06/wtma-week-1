@@ -1,0 +1,610 @@
+Program-1
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Exam Preparation Portal</title>
+</head>
+
+<body bgcolor="#f2f6ff">
+
+    <center>
+        <h1>Online Exam Preparation Portal</h1>
+        <h3>Student Information and Exam Preparation Details</h3>
+    </center>
+
+    <hr>
+
+    <!-- Unordered List for Student Details -->
+    <h2>Student Details</h2>
+    <ul>
+        <li>Name: Yogaa</li>
+        <li>Department: Computer Science and Engineering</li>
+        <li>Year: III Year</li>
+        <li>Section: A</li>
+    </ul>
+
+    <!-- Ordered List for Exam Preparation Steps -->
+    <h2>Steps for Online Exam Preparation</h2>
+    <ol>
+        <li>Create an account in the portal</li>
+        <li>Login using username and password</li>
+        <li>Select the subject for preparation</li>
+        <li>Attend mock tests and practice quizzes</li>
+        <li>Review results and performance analysis</li>
+    </ol>
+
+    <!-- Table for Student Records -->
+    <h2>Student Exam Records</h2>
+
+    <table border="2" cellpadding="10" cellspacing="0">
+        <tr bgcolor="#d1e0ff">
+            <th>Student ID</th>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Mock Test Score</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>101</td>
+            <td>Yogaa</td>
+            <td>Data Structures</td>
+            <td>85</td>
+            <td>Pass</td>
+        </tr>
+
+        <tr>
+            <td>102</td>
+            <td>Arun</td>
+            <td>Operating Systems</td>
+            <td>78</td>
+            <td>Pass</td>
+        </tr>
+
+        <tr>
+            <td>103</td>
+            <td>Priya</td>
+            <td>Database Management</td>
+            <td>92</td>
+            <td>Excellent</td>
+        </tr>
+
+        <tr>
+            <td>104</td>
+            <td>Karthik</td>
+            <td>Computer Networks</td>
+            <td>65</td>
+            <td>Needs Improvement</td>
+        </tr>
+    </table>
+
+    <br>
+    <hr>
+
+    <center>
+        <p>© 2026 Online Exam Preparation Portal</p>
+    </center>
+
+</body>
+</html>
+
+program-2
+
+
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Exam Preparation Portal</title>
+</head>
+
+<frameset rows="20%,80%">
+    
+    <frame src="header.html" name="header">
+
+    <frameset cols="25%,75%">
+        <frame src="menu.html" name="menu">
+        <frame src="login.html" name="content">
+    </frameset>
+
+</frameset>
+
+</html>
+
+header.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Header</title>
+</head>
+
+<body bgcolor="lightblue">
+    <center>
+        <h1>ONLINE EXAM PREPARATION PORTAL</h1>
+        <h3>Learn • Practice • Succeed</h3>
+    </center>
+</body>
+
+</html>
+
+menu.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Menu</title>
+</head>
+
+<body bgcolor="lightyellow">
+
+    <h3>Navigation</h3>
+
+    <ul>
+        <li><a href="login.html" target="content">Login</a></li>
+        <li><a href="catalogue.html" target="content">Course Catalogue</a></li>
+        <li><a href="register.html" target="content">Registration</a></li>
+    </ul>
+
+</body>
+
+</html>
+
+login.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+</head>
+
+<body bgcolor="lavender">
+
+    <center>
+        <h2>Student Login</h2>
+
+        <form>
+            <table>
+                <tr>
+                    <td>Username:</td>
+                    <td><input type="text" name="username"></td>
+                </tr>
+
+                <tr>
+                    <td>Password:</td>
+                    <td><input type="password" name="password"></td>
+                </tr>
+
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" value="Login">
+                        <input type="reset" value="Clear">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </center>
+
+</body>
+</html>
+
+catalogue.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Catalogue</title>
+</head>
+
+<body bgcolor="lightcyan">
+
+    <center>
+        <h2>Available Courses</h2>
+
+        <table border="2" cellpadding="10" cellspacing="0">
+            <tr bgcolor="lightgreen">
+                <th>Course ID</th>
+                <th>Course Name</th>
+                <th>Instructor</th>
+                <th>Price</th>
+            </tr>
+
+            <tr>
+                <td>C101</td>
+                <td>Data Structures</td>
+                <td>Dr. Kumar</td>
+                <td>₹1500</td>
+            </tr>
+
+            <tr>
+                <td>C102</td>
+                <td>Operating Systems</td>
+                <td>Prof. Arun</td>
+                <td>₹1800</td>
+            </tr>
+
+            <tr>
+                <td>C103</td>
+                <td>Database Management</td>
+                <td>Dr. Priya</td>
+                <td>₹2000</td>
+            </tr>
+
+            <tr>
+                <td>C104</td>
+                <td>Computer Networks</td>
+                <td>Mr. Raj</td>
+                <td>₹1600</td>
+            </tr>
+
+        </table>
+    </center>
+
+</body>
+</html>
+
+ register.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration</title>
+</head>
+
+<body bgcolor="mistyrose">
+
+    <center>
+        <h2>New Student Registration</h2>
+
+        <form>
+            <table>
+
+                <tr>
+                    <td>Name:</td>
+                    <td><input type="text"></td>
+                </tr>
+
+                <tr>
+                    <td>Email:</td>
+                    <td><input type="email"></td>
+                </tr>
+
+                <tr>
+                    <td>Password:</td>
+                    <td><input type="password"></td>
+                </tr>
+
+                <tr>
+                    <td>Gender:</td>
+                    <td>
+                        <input type="radio" name="g"> Male
+                        <input type="radio" name="g"> Female
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Address:</td>
+                    <td><textarea rows="4" cols="20"></textarea></td>
+                </tr>
+
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" value="Register">
+                        <input type="reset" value="Reset">
+                    </td>
+                </tr>
+
+            </table>
+        </form>
+    </center>
+
+</body>
+</html>
+
+program-3
+
+ index.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Exam Preparation Portal</title>
+</head>
+
+<body bgcolor="lightyellow">
+
+    <center>
+        <h1>ONLINE EXAM PREPARATION PORTAL</h1>
+        <h3>Click the links below to view course images</h3>
+    </center>
+
+    <hr>
+
+    <!-- Anchor Links -->
+    <h3>Courses:</h3>
+
+    <a href="imagepage.html" target="frame1">View Data Structures Course</a>
+    <br><br>
+
+    <a href="imagepage.html" target="frame1">View Operating Systems Course</a>
+    <br><br>
+
+    <a href="imagepage.html" target="frame1">View Database Management Course</a>
+
+    <hr>
+
+    <!-- Iframe -->
+    <iframe name="frame1" width="600" height="400" border="2">
+    </iframe>
+
+</body>
+</html>
+
+ imagepage.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Image</title>
+</head>
+
+<body bgcolor="lightblue">
+
+    <center>
+        <h2>Online Exam Preparation Course</h2>
+
+        <img src="exam.jpg" 
+             width="400" 
+             height="250" 
+             alt="Online Exam Preparation">
+
+        <p>This course helps students prepare for exams with mock tests and practice materials.</p>
+    </center>
+
+</body>
+</html>
+
+PROGRAM-4
+
+student_form.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Exam Preparation Portal - Student Form</title>
+</head>
+
+<body bgcolor="lightcyan">
+
+    <center>
+        <h1>ONLINE EXAM PREPARATION PORTAL</h1>
+        <h2>Student Registration Form</h2>
+    </center>
+
+    <hr>
+
+    <form action="submit.html" method="POST" name="studentForm">
+
+        <table align="center" cellpadding="10">
+
+            <!-- Name -->
+            <tr>
+                <td>Name:</td>
+                <td>
+                    <input type="text"
+                           name="student_name"
+                           placeholder="Enter your name"
+                           required>
+                </td>
+            </tr>
+
+            <!-- Email -->
+            <tr>
+                <td>Email:</td>
+                <td>
+                    <input type="email"
+                           name="email"
+                           placeholder="Enter your email"
+                           required>
+                </td>
+            </tr>
+
+            <!-- Branch -->
+            <tr>
+                <td>Branch:</td>
+                <td>
+                    <select name="branch" required>
+                        <option value="">-- Select Branch --</option>
+                        <option value="CSE">CSE</option>
+                        <option value="ECE">ECE</option>
+                        <option value="EEE">EEE</option>
+                        <option value="MECH">MECH</option>
+                    </select>
+                </td>
+            </tr>
+
+            <!-- Gender -->
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" name="gender" value="Male" required> Male
+                    <input type="radio" name="gender" value="Female"> Female
+                </td>
+            </tr>
+
+            <!-- Address -->
+            <tr>
+                <td>Address:</td>
+                <td>
+                    <textarea name="address"
+                              rows="4"
+                              cols="25"
+                              placeholder="Enter your address"
+                              required></textarea>
+                </td>
+            </tr>
+
+            <!-- Buttons -->
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+</body>
+</html>
+
+submit.html 
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Submitted</title>
+</head>
+
+<body bgcolor="lightgreen">
+
+    <center>
+        <h1>Registration Successful ✅</h1>
+        <h2>Thank you for registering in Online Exam Preparation Portal</h2>
+
+        <a href="student_form.html">Go Back</a>
+    </center>
+
+</body>
+</html>
+
+PROGRAM-5
+
+index.html 
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Exam Preparation Portal</title>
+</head>
+
+<frameset cols="25%,75%">
+
+    <!-- Navigation Frame -->
+    <frame src="content.html" name="nav">
+
+    <!-- Map and Content Frame -->
+    <frame src="map.html" name="display">
+
+</frameset>
+
+</html>
+
+map.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exam Portal Map</title>
+</head>
+
+<body bgcolor="#fef6fb">
+
+<center>
+    <h2>Online Exam Preparation Portal Map</h2>
+
+    <img src="exammap.jpg" width="600" height="400" usemap="#exammap" border="2">
+
+    <map name="exammap">
+
+        <!-- Hotspot 1 -->
+        <area shape="rect"
+              coords="50,50,200,150"
+              href="content.html"
+              target="display"
+              alt="Mock Tests">
+
+        <!-- Hotspot 2 -->
+        <area shape="rect"
+              coords="250,50,400,150"
+              href="content.html"
+              target="display"
+              alt="Study Materials">
+
+        <!-- Hotspot 3 -->
+        <area shape="rect"
+              coords="150,200,350,320"
+              href="content.html"
+              target="display"
+              alt="Results">
+
+    </map>
+
+</center>
+
+</body>
+</html>
+
+content.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Portal Information</title>
+</head>
+
+<body bgcolor="#e0f7fa">
+
+<center>
+    <h2>Welcome to Online Exam Preparation Portal</h2>
+
+    <p>
+        This portal provides students with:
+    </p>
+
+    <ul>
+        <li>Mock Tests</li>
+        <li>Study Materials</li>
+        <li>Performance Analysis</li>
+        <li>Exam Results</li>
+    </ul>
+
+    <p>
+        Click different sections on the map to explore features.
+    </p>
+
+</center>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
